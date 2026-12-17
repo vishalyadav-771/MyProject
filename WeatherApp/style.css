@@ -1,3 +1,162 @@
-body{ text-align:center; font-family:sans-serif; margin-top:50px; }
-input{ padding:10px; width:200px; }
-button{ padding:10px 20px; margin-left:5px; }
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: linear-gradient(145deg, #eff6ff, #f8fbff 60%, #eef5fc);
+    color: #17243b;
+    font-family: system-ui, sans-serif;
+}
+
+.weather-card {
+    width: min(100%, 560px);
+    padding: 36px;
+    border: 1px solid #dce8f4;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0 18px 50px #263b5b14;
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    color: #526b91;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.description {
+    margin: 8px 0 26px;
+    color: #63718a;
+}
+
+label {
+    display: block;
+    margin: 16px 0 8px;
+    color: #526079;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.search-row {
+    display: flex;
+    gap: 8px;
+}
+
+input,
+select,
+.button {
+    min-height: 46px;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e3;
+    border-radius: 10px;
+    font: inherit;
+}
+
+input {
+    min-width: 0;
+    flex: 1;
+    color: inherit;
+}
+
+select {
+    width: 100%;
+    background: #fff;
+    color: inherit;
+}
+
+.button {
+    border-color: #2456c4;
+    background: #2456c4;
+    color: #fff;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.button:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.status {
+    min-height: 24px;
+    margin: 18px 0 0;
+    color: #526079;
+}
+
+#weather-result {
+    margin-top: 8px;
+    padding-top: 20px;
+    border-top: 1px solid #e5ebf3;
+}
+
+h2 {
+    margin: 0;
+    font-size: 1.35rem;
+}
+
+.condition {
+    margin: 6px 0 18px;
+    color: #63718a;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0;
+}
+
+.weather-details div {
+    padding: 14px;
+    border-radius: 12px;
+    background: #f3f7fc;
+}
+
+dt {
+    color: #63718a;
+    font-size: 0.85rem;
+}
+
+dd {
+    margin: 6px 0 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.attribution {
+    margin: 22px 0 0;
+    color: #75839a;
+    font-size: 0.8rem;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #82a8ff;
+    outline-offset: 3px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 460px) {
+    .weather-card {
+        padding: 26px 20px;
+    }
+
+    .search-row {
+        flex-direction: column;
+    }
+}
