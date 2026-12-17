@@ -1,15 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Weather App</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#eff6ff">
+    <title>Weather | Small Tools</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-<h1>Weather App</h1>
-<input type="text" id="city" placeholder="Enter city">
-<button id="getWeather">Get Weather</button>
-<p id="weather"></p>
-<script src="script.js"></script>
+    <main class="weather-card">
+        <p class="eyebrow">SMALL TOOLS</p>
+        <h1>Local weather</h1>
+        <p class="description">Look up current conditions for a city.</p>
+
+        <form id="weather-form">
+            <label for="city">City</label>
+            <div class="search-row">
+                <input id="city" name="city" type="search" placeholder="e.g. Delhi" autocomplete="address-level2" maxlength="80" required>
+                <button id="get-weather" class="button" type="submit">Get weather</button>
+            </div>
+
+            <label for="unit">Temperature unit</label>
+            <select id="unit" name="unit">
+                <option value="celsius">Celsius (°C)</option>
+                <option value="fahrenheit">Fahrenheit (°F)</option>
+            </select>
+        </form>
+
+        <p id="status" class="status" role="status" aria-live="polite" aria-atomic="true"></p>
+
+        <section id="weather-result" aria-labelledby="location" hidden>
+            <h2 id="location"></h2>
+            <p id="condition" class="condition"></p>
+            <dl class="weather-details">
+                <div>
+                    <dt>Temperature</dt>
+                    <dd id="temperature"></dd>
+                </div>
+                <div>
+                    <dt>Feels like</dt>
+                    <dd id="feels-like"></dd>
+                </div>
+                <div>
+                    <dt>Humidity</dt>
+                    <dd id="humidity"></dd>
+                </div>
+                <div>
+                    <dt>Wind</dt>
+                    <dd id="wind"></dd>
+                </div>
+            </dl>
+        </section>
+
+        <p class="attribution">Weather data provided by Open-Meteo.</p>
+    </main>
 </body>
 </html>
