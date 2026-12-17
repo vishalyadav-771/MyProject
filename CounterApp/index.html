@@ -1,14 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Counter App</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f6fb">
+    <title>Counter | Small Tools</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-<h1>Counter: <span id="count">0</span></h1>
-<button id="inc">+</button>
-<button id="dec">-</button>
-<script src="script.js"></script>
+    <main class="counter-card">
+        <p class="eyebrow">SMALL TOOLS</p>
+        <h1>Counter</h1>
+        <p class="description">A simple way to keep count.</p>
+
+        <output id="count" class="count" aria-live="polite" aria-atomic="true">0</output>
+
+        <label for="step">Change by</label>
+        <input id="step" type="number" value="1" min="1" step="1" required>
+
+        <div class="controls" aria-label="Counter controls">
+            <button id="decrement" type="button" class="button button-secondary" aria-label="Decrease count">−</button>
+            <button id="reset" type="button" class="button button-secondary">Reset</button>
+            <button id="increment" type="button" class="button button-primary" aria-label="Increase count">+</button>
+        </div>
+    </main>
 </body>
 </html>
